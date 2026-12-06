@@ -7,7 +7,9 @@ const HOST = "rudrasarker.is-a.dev";
 const KEY_LOCATION = `https://${HOST}/site2/${KEY}.txt`;
 
 const URLS_TO_SUBMIT = [
+  "https://rudrasarker.is-a.dev/",
   "https://rudrasarker.is-a.dev/site2/",
+  "https://rudrasarker.is-a.dev/site2/llms.txt",
   "https://rudrasarker.is-a.dev/site2/research.html",
   "https://rudrasarker.is-a.dev/site2/projects.html",
   "https://rudrasarker.is-a.dev/site2/blog.html",
