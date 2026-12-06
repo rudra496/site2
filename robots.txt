@@ -1,6 +1,6 @@
 # =========================================================
 # robots.txt for Rudra Sarker Portfolio
-# https://rudra496.github.io/site2/
+# https://rudrasarker.is-a.dev/site2/
 # =========================================================
 
 # ---------------------------------------------------------
@@ -28,7 +28,8 @@ Allow: /about.html
 Allow: /contact.html
 
 # Sitemap declaration
-Sitemap: https://rudra496.github.io/site2/sitemap.xml
+Sitemap: https://rudrasarker.is-a.dev/site2/sitemap.xml
+Sitemap: https://rudrasarker.is-a.dev/site2/feed.xml
 Crawl-delay: 1
 
 

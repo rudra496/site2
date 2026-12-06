@@ -5,267 +5,343 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
-    <loc>https://rudra496.github.io/site2/research.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.00</priority>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site2/Profile.webp</image:loc>
+      <image:title>Rudra Sarker — SIIF 2026 Bronze Prize Project Lead &amp; AI/Robotics Researcher</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/research.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>1.00</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/projects.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/achievements.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/index.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/gallery.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/about.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/about.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/contact.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/hackathon/index.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/siif-2026-aquatrap-ai-bronze-medal-seoul-rudra-sarker.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.00</priority>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site2/figures/siif-2026-bangladesh-team-seoul.jpg</image:loc>
+      <image:title>Team Innovate Bangladesh holding Bangladesh Flag and KIPA Certificate at SIIF 2026 Seoul</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site2/figures/siif-2026-ipe-association-rudra.jpg</image:loc>
+      <image:title>IPE Association SUST Spotlight of Rudra Sarkar winning SIIF 2026 Bronze Prize</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site2/figures/siif-2026-sipeaa-rudra.jpg</image:loc>
+      <image:title>SIPEAA SUST IPE Alumni Association congratulating Rudra Sarkar at SIIF 2026</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site2/figures/siif-2026-publician.jpg</image:loc>
+      <image:title>Publician feature card on Bangladesh winning Bronze at SIIF 2026 Seoul</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site2/figures/siif-2026-bronze-medal-certificate.jpg</image:loc>
+      <image:title>SIIF 2026 Bronze Medal and KIPA Certificate close-up</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://rudrasarker.is-a.dev/site2/figures/siif-2026-official-certificate.jpg</image:loc>
+      <image:title>Official KIPA SIIF 2026 Bronze Prize Certificate #20261343</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/3d-science-lab-interactive-stem-education.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/gallery.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/ai-code-trust-validator-security-tool.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/achievements.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/codevista-code-analysis-scanner.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/contact.html</loc>
-    <lastmod>2026-08-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://rudra496.github.io/site2/projects/team-signtalk.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/devroadmaps-free-developer-roadmaps.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects/assistive-smart-eyeglass.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/edgebrain-ai-edge-intelligence-platform.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects/dual-axis-solar-tracker.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects/smart-door-security.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/github-projects-showcase.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects/wifi-control-car.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/glm-5-turbo-coding-plan-review-2026.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects/led-matrix-notice-board.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/glm-coding-plan-evaluation.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects/team-esb4-bacteria-detection.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/hyper-reason-autonomous-test-time-compute-kv-cache.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects/line-following-robot.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/media-coverage-achievements-rudra-sarker.html</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/projects/the-magic-of-90s-bling.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/mindwell-mental-health-platform.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/sign-talk-smart-glove-sign-language-translation.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/mindwell-open-source-mental-health-platform-update.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/rice360-global-health-tech-design-competition.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/nexus-agent-self-evolving-local-ai-framework.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/sust-innovation-hub-pre-seed-funding-sign-talk.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/sightlineai-assistive-eyewear-visually-impaired.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/omnicopter-energy-aware-uav-control.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/3d-science-lab-interactive-stem-education.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/open-science-cern-zenodo-10-flagship-ai-repositories.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/sciencelab3d-nextjs-interactive-3d-science-experiments.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/pid-controllers-robotics-magic.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/mindwell-open-source-mental-health-platform-update.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/rice360-global-health-tech-design-competition.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/github-projects-showcase.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/sciencelab3d-nextjs-interactive-3d-science-experiments.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/nosian-magazine-talks-to-zai-ambassador-rudra-sarker.html</loc>
-    <lastmod>2026-08-30</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/sightlineai-assistive-eyewear-visually-impaired.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.95</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/media-coverage-achievements-rudra-sarker.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/sign-language-dataset-hub.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/mindwell-mental-health-platform.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/sign-talk-smart-glove-sign-language-translation.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/glm-5-turbo-coding-plan-review-2026.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/spark-oss-repository-toolkit.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/glm-coding-plan-evaluation.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/stealthhumanizer-free-ai-text-humanizer.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/pid-controllers-robotics-magic.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/stroke-rehabilitation-activity-classification.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/the-magic-of-90s-bling-phone-sticker.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/sust-innovation-hub-pre-seed-funding-sign-talk.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/termmind-ai-terminal-assistant.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/termmind-ai-terminal-assistant.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/codevista-code-analysis-scanner.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/the-magic-of-90s-bling-phone-sticker.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/devroadmaps-free-developer-roadmaps.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/trafficstudy-network-traffic-education.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/sign-language-dataset-hub.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/trafficstudygo-go-traffic-simulation.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/edgebrain-ai-edge-intelligence-platform.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/blog/worldsim-ai-digital-twin-simulation-platform.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/nexus-agent-self-evolving-local-ai-framework.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/assistive-smart-eyeglass.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/stealthhumanizer-free-ai-text-humanizer.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/dual-axis-solar-tracker.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/ai-code-trust-validator.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/led-matrix-notice-board.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/ethnoveterinary-herbal-practices-poultry-journal-of-ethnopharmacology.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/line-following-robot.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/open-science-cern-zenodo-10-flagship-ai-repositories.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/smart-door-security.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.80</priority>
   </url>
   <url>
-    <loc>https://rudra496.github.io/site2/blog/hyper-reason-autonomous-test-time-compute-kv-cache.html</loc>
-    <lastmod>2026-08-27</lastmod>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/team-esb4-bacteria-detection.html</loc>
+    <lastmod>2026-10-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/team-signtalk.html</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/the-magic-of-90s-bling.html</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://rudrasarker.is-a.dev/site2/projects/wifi-control-car.html</loc>
+    <lastmod>2026-10-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
   </url>
 </urlset>
